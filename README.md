@@ -1,16 +1,19 @@
 # Abdalhamid Albeik
 
-I'm a Computer Engineering student at Karabük University working on applied machine learning for cybersecurity. I'm interested in how security analysts can prioritize alerts, understand model decisions, and account for uncertainty when review time is limited.
+Computer Engineering student at Karabük University. I work on machine learning for cybersecurity, with a focus on detection, explainability, and how analysts use model outputs.
 
-## Featured project
+## Featured projects
 
 ### [AI-Assisted SOC Alert Triage](https://github.com/abdalhamedalbek/ai-assisted-soc-alert-triage)
 
-During my IT internship at Karabük University, I worked on a prototype that ranks alerts within a fixed review budget. My implementation work included the Microsoft GUIDE evaluation pipeline, Wazuh and Suricata integrations, and an analyst workbench that explains why alerts were selected. The public showcase includes the methodology, evaluation results and limitations, selected code excerpts, and screenshots.
+During my IT internship at Karabük University, I worked on a prototype that prioritizes alerts under a fixed analyst review budget. My work included the evaluation pipeline, Wazuh and Suricata integrations, and the analyst workbench for inspecting ranking decisions. [Interactive demo](https://abdalhamedalbek.github.io/ai-assisted-soc-alert-triage/)
 
-## Other project work
+### [SupplyTrace-GNN](https://github.com/abdalhamedalbek/supplytrace-gnn)
 
-- **SupplyTrace-GNN** — Compared conventional machine-learning and graph-based approaches for detecting malicious Python packages using installation-behavior data.
-- **Explainable Ensemble IDS for Smart Campus Networks** — Contributed to an ensemble intrusion detection system combining feature selection with SHAP-based explanations.
+I carried out experiments comparing graph and tabular models for screening Python packages using installation evidence. The demo shows how an analyst can inspect a behavior graph and compare model outputs on synthetic cases. [Interactive demo](https://abdalhamedalbek.github.io/supplytrace-gnn/)
 
-**Tools used:** Python, scikit-learn, FastAPI, SQLite, Wazuh, and Suricata.
+## Other research work
+
+**Explainable Ensemble IDS for Smart Campus Networks.** Ensemble intrusion detection with feature selection and SHAP-based explanations.
+
+**Tools:** Python, scikit-learn, PyTorch, XGBoost, FastAPI, SQLite, Wazuh, and Suricata.
