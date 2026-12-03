@@ -6,7 +6,7 @@ I build on a university foundation in programming, object-oriented programming, 
 
 My interests include explainable detection, reliable model evaluation, and tools that help analysts inspect evidence.
 
-[LinkedIn](https://www.linkedin.com/in/abdalhamed-albek/) · [Research publications](#research-publications)
+[LinkedIn](https://www.linkedin.com/in/abdalhamed-albek/)
 
 ## Featured projects
 
@@ -31,10 +31,3 @@ The public demos replay synthetic examples and saved outputs. Each repository ex
 **Research:** artificial intelligence, machine learning, data mining, cybersecurity, explainable AI, and model evaluation.
 
 **Tools used across my projects:** Python, scikit-learn, PyTorch, XGBoost, FastAPI, SQLite, Wazuh, and Suricata.
-
-## Research publications
-
-| Paper | Venue | Publication |
-| --- | --- | --- |
-| Explainable Ensemble Intrusion Detection for Smart Campus Networks | IMAEC 11, Bucharest, Romania | October 5, 2026 · pp. 36–46 · [Proceedings](https://ubsder.org/wp-content/uploads/2026/10/11.IMAEC-CONGRESS-BOOK.pdf) |
-| Leakage-Aware Evaluation of High-Cardinality Encoding and Prediction Uncertainty in Used-Car Pricing | GlobalCon Summit II – TECHNOVA, Rome, Italy | October 25, 2026 · pp. 1026–1035 · [Proceedings](https://ubsder.org/wp-content/uploads/2026/10/2.GLOBALCON-BOOK.pdf) |
